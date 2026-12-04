@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical Support & FAQ for LocalStudio (本地工坊) — ID photo creation, document OCR, handwritten signatures, media tools, and App Store purchase verification.">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title data-title-en="Technical Support · LocalStudio" data-title-zh="技术支持 · 本地工坊">Technical Support · LocalStudio</title>
+  <link rel="stylesheet" href="style.css?v=20261204">
+</head>
+<body>
+  <a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+
+  <header>
+    <a class="brand" href="./">
+      <span class="en">LocalStudio</span>
+      <span class="zh">本地工坊</span>
+    </a>
+    <nav aria-label="Site navigation">
+      <a href="./"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+      <a aria-current="page" href="support.html"><span class="en">Technical Support</span><span class="zh">技术支持</span></a>
+    </nav>
+    <button class="language" type="button" aria-label="切换为中文">中文</button>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="eyebrow">
+        <span class="en">LOCALSTUDIO · TECHNICAL SUPPORT</span>
+        <span class="zh">本地工坊 · 技术支持中心</span>
+      </div>
+      <h1>
+        <span class="en">How can we help?</span>
+        <span class="zh">开发者技术支持</span>
+      </h1>
+      <p class="lead">
+        <span class="en">Find quick answers for App Store purchase verification, AI portrait cutout, permissions, document OCR, and audio/video export—or email us directly.</span>
+        <span class="zh">查看 App Store 正版验证、人像抠图、相册/相机权限、文档 OCR 与音视频导出的常见问题解答，或直接发送邮件联系开发者。</span>
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="mailto:charlieleung842@gmail.com?subject=LocalStudio%20Support">
+          <span class="en">Email Support</span>
+          <span class="zh">发送支持邮件</span>
+        </a>
+        <a class="button secondary" href="./">
+          <span class="en">Read Privacy Policy</span>
+          <span class="zh">查看隐私政策</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="toc" aria-label="FAQ topics">
+      <a href="#faq-purchase"><span class="en">Purchase Verification</span><span class="zh">正版授权校验</span></a>
+      <a href="#faq-ai"><span class="en">AI Cutout Model</span><span class="zh">AI 点按抠图模型</span></a>
+      <a href="#faq-permissions"><span class="en">Camera &amp; Photos</span><span class="zh">相机与相册权限</span></a>
+      <a href="#faq-specs"><span class="en">ID Photo Specs</span><span class="zh">证件规格与地区</span></a>
+      <a href="#faq-scan"><span class="en">Scan &amp; OCR PDF</span><span class="zh">文档扫描与 OCR</span></a>
+      <a href="#faq-media"><span class="en">Audio, Video &amp; Sign</span><span class="zh">音视频与手写签名</span></a>
+      <a href="#faq-refund"><span class="en">Refunds &amp; Contact</span><span class="zh">退款与邮件反馈</span></a>
+    </div>
+
+    <article lang="en">
+      <section id="faq-purchase">
+        <h2>1. "Purchase Verification Required" or License Check Failed</h2>
+        <p>LocalStudio checks your App Store purchase entitlement locally via StoreKit. If verification does not pass:</p>
+        <ul>
+          <li>Make sure your iPhone or iPad is signed in under <strong>Settings &gt; Apple Account &gt; Media &amp; Purchases</strong> with the same Apple ID used to purchase LocalStudio.</li>
+          <li>Ensure your device has an active internet connection, then tap <strong>Verify App Store Purchase</strong> on the verification screen to refresh Apple's signed receipt.</li>
+          <li>Make sure you installed LocalStudio from the official <a href="https://apps.apple.com/app/id6842755853" target="_blank" rel="noopener noreferrer">App Store listing</a>.</li>
+        </ul>
+      </section>
+
+      <section id="faq-ai">
+        <h2>2. Interactive AI Point-Click Cutout Prompts to Prepare Model</h2>
+        <p>Standard automatic portrait matting and manual brush editing work completely offline without extra downloads. Only the optional point-click interactive refinement uses Apple's on-device interactive segmentation model.</p>
+        <p>If your device has not cached that Apple model yet, connect to Wi-Fi or cellular data and tap the banner action in LocalStudio to let iOS prepare the model resource from Apple. Once prepared, cutout refinement runs locally.</p>
+      </section>
+
+      <section id="faq-permissions">
+        <h2>3. Cannot Access Camera or Save Exported Photos</h2>
+        <ul>
+          <li>Open <strong>Settings &gt; Privacy &amp; Security &gt; Photos</strong> (or <strong>Camera</strong>) and allow access for <strong>LocalStudio</strong>.</li>
+          <li>If you prefer not to grant Photos library permissions, you can always use <strong>Import File</strong> and <strong>Export to Files</strong> to work through the system Files app instead.</li>
+        </ul>
+      </section>
+
+      <section id="faq-specs">
+        <h2>4. Switching ID Photo Country Presets, Units, or Custom Pixel Sizes</h2>
+        <p>Tap the globe button (<code>🌐</code>) at the top right of the Home screen to switch your interface language or region preset (China, HK/TW, US, Japan, Korea, EU/Schengen, UK, Canada, Australia, Singapore).</p>
+        <p>You can also choose <strong>All Specs</strong> or <strong>Custom Size</strong> to enter exact pixel dimensions (1 to 8192 px, up to 32 megapixels total) and pick white, blue, red, custom RGB, or transparent PNG backgrounds.</p>
+      </section>
+
+      <section id="faq-scan">
+        <h2>5. Document Scanning, Searchable PDF, and OCR Languages</h2>
+        <ul>
+          <li>Use the system document camera on iPhone/iPad, or import images/photos to adjust the four paper corners and switch between Original, Grayscale, and High-Contrast enhancement.</li>
+          <li>Turn on <strong>Searchable PDF</strong> to embed an on-device Vision OCR text layer, or use <strong>OCR Existing PDF</strong> to add selectable/searchable text to image-only scanned PDFs.</li>
+        </ul>
+      </section>
+
+      <section id="faq-media">
+        <h2>6. Image, Signature, and Audio/Video Format Support</h2>
+        <ul>
+          <li><strong>Images &amp; Stickers:</strong> Imports system-supported formats (including JPG, PNG, HEIC, WebP); exports JPG, PNG (with transparency), and HEIC with optional byte-size compression targets.</li>
+          <li><strong>Handwritten Signatures:</strong> Supports finger and Apple Pencil input, exports transparent PNGs, and lets you store signatures in-session for overlaying as photo or video stickers.</li>
+          <li><strong>Audio &amp; Video:</strong> Audio tools export M4A (AAC), 24-bit WAV, and FLAC (also imports MP3). Video tools export MP4 or MOV (H.264 / HEVC, up to 1080p / 4K) with <code>0.25x–4x</code> speed segments, background audio fade-in/out, and timed stickers.</li>
+        </ul>
+      </section>
+
+      <section id="faq-refund">
+        <h2>7. Refunds, Billing, and Contacting Support</h2>
+        <p>App Store billing and refund requests are handled exclusively by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> and sign in with your Apple Account.</p>
+        <p>For bug reports or feature feedback, email <a href="mailto:charlieleung842@gmail.com?subject=LocalStudio%20Support">charlieleung842@gmail.com</a> and include your device model, iOS/iPadOS version, app version, and steps to reproduce. Please do not send personal ID photos or passwords.</p>
+      </section>
+    </article>
+
+    <article lang="zh-CN">
+      <section id="faq-purchase">
+        <h2>1. 提示“正版授权校验未通过”或无法验证购买记录？</h2>
+        <p>本地工坊通过 StoreKit 在设备端验证 App Store 正版授权。如果校验未通过，请按以下步骤排查：</p>
+        <ul>
+          <li>确认设备在 <strong>系统设置 &gt; Apple 账户 &gt; 媒体与购买项目</strong> 中登录的是当时购买本应用的 Apple ID。</li>
+          <li>确保当前网络可用，点击校验页面上的<strong>“验证 App Store 购买记录”</strong>按钮向 Apple 同步交易凭证。</li>
+          <li>确认应用是从 <a href="https://apps.apple.com/app/id6842755853" target="_blank" rel="noopener noreferrer">App Store 官方商店</a> 安装的正版版本。</li>
+        </ul>
+      </section>
+
+      <section id="faq-ai">
+        <h2>2. 使用 AI 点按精细抠图时提示需要准备模型资源？</h2>
+        <p>常规自动人像抠图与手动笔刷修图完全离线可用，无需额外下载。仅可选的“AI 点按精细抠图”功能依赖 Apple 系统端侧交互式分割模型。</p>
+        <p>若您的设备尚未缓存该系统模型，请在连接网络后点击应用内横幅按钮，让系统从 Apple 准备模型资源；准备完成后即可持续在本地执行。</p>
+      </section>
+
+      <section id="faq-permissions">
+        <h2>3. 无法拍照或保存成品到相册怎么办？</h2>
+        <ul>
+          <li>请前往 <strong>系统设置 &gt; 隐私与安全性 &gt; 照片</strong>（或<strong>相机</strong>），确认已允许 <strong>本地工坊</strong> 访问。</li>
+          <li>如不想授予相册权限，也可以全程通过<strong>“导入文件”</strong>与<strong>“导出到文件”</strong>经由系统“文件”应用完成导入与保存。</li>
+        </ul>
+      </section>
+
+      <section id="faq-specs">
+        <h2>4. 如何切换国家/地区证件规格或自定义像素尺寸？</h2>
+        <p>点击首页右上角的地球图标（<code>🌐</code>），即可切换界面语言及默认国家/地区规格预设（支持中国大陆、中国港澳台、美国、日本、韩国、申根/欧盟、英国、加拿大、澳大利亚、新加坡）。</p>
+        <p>您也可以点击<strong>“全部规格”</strong>或<strong>“自定义尺寸”</strong>，自由设定 1 ～ 8192 像素（总像素不超过 3200 万）的导出尺寸，并选择白底、蓝底、红底、自定义 RGB 或透明 PNG。</p>
+      </section>
+
+      <section id="faq-scan">
+        <h2>5. 文档扫描、可搜索 PDF 与 OCR 文字识别说明</h2>
+        <ul>
+          <li>可在支持的 iPhone/iPad 上调用系统纸张扫描相机，或从相册/文件导入文档照片，自由微调四角透视并切换原色、灰阶或高对比度增强模式。</li>
+          <li>开启<strong>“可搜索 PDF”</strong>后将通过本地 Vision OCR 写入可复制文字层；已有纯图扫描 PDF 也可使用<strong>“导入纯图扫描 PDF”</strong>补全可搜索文字层。</li>
+        </ul>
+      </section>
+
+      <section id="faq-media">
+        <h2>6. 图片、手写签名与音视频支持哪些格式？</h2>
+        <ul>
+          <li><strong>图片与贴纸：</strong>支持导入系统兼容图片（含 JPG、PNG、HEIC、WebP），导出支持 JPG、透明 PNG 与 HEIC，并支持按目标文件大小自动压缩。</li>
+          <li><strong>手写签名：</strong>支持手指与 Apple Pencil 书写，导出透明背景 PNG，也可存入当次签名库作为照片/视频贴纸使用。</li>
+          <li><strong>音视频工坊：</strong>音频支持导出 M4A（AAC）、24 位 WAV 与 FLAC（支持导入 MP3 转码）；视频支持导出 MP4 / MOV（H.264 / HEVC，最高 1080p / 4K），支持 <code>0.25×–4×</code> 分段变速、配乐淡入淡出及定时贴纸。</li>
+        </ul>
+      </section>
+
+      <section id="faq-refund">
+        <h2>7. 退款账单与联系技术支持</h2>
+        <p>App Store 的所有账单与退款均由 Apple 官方统一处理。如需申请退款，请使用购买时的 Apple 账户访问 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> 提交申请。</p>
+        <p>如遇功能异常或有改进建议，请发送邮件至 <a href="mailto:charlieleung842@gmail.com?subject=LocalStudio%20Support">charlieleung842@gmail.com</a>，并尽量附上设备型号、系统版本、应用版本及复现步骤。请勿附带个人证件原图或密码等敏感信息。</p>
+      </section>
+    </article>
+
+    <div class="contact-card">
+      <div>
+        <div class="contact-label"><span class="en">DEVELOPER EMAIL</span><span class="zh">开发者支持邮箱</span></div>
+        <a class="contact-email" href="mailto:charlieleung842@gmail.com?subject=LocalStudio%20Support">charlieleung842@gmail.com</a>
+        <p class="contact-note">
+          <span class="en">We usually respond to support and privacy inquiries via email.</span>
+          <span class="zh">有关使用故障、功能建议或隐私问题，均可通过此邮箱联系我们。</span>
+        </p>
+      </div>
+      <a class="button" href="mailto:charlieleung842@gmail.com?subject=LocalStudio%20Support"><span class="en">Send Email</span><span class="zh">发送邮件</span></a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 LocalStudio · <span class="en">All processing stays on your device</span><span class="zh">全链路本地离线处理</span></span>
+    <span class="footer-links">
+      <a href="./"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+      <a href="support.html"><span class="en">Support</span><span class="zh">技术支持</span></a>
+      <a href="https://apps.apple.com/app/id6842755853" target="_blank" rel="noopener noreferrer">App Store</a>
+    </span>
+  </footer>
+
+  <script src="app.js?v=20261204"></script>
+</body>
+</html>

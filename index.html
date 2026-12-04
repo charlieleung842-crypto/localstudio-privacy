@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for LocalStudio (本地工坊) — 100% on-device ID photo, image, document scan & OCR, signature, and media studio for iPhone and iPad.">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title data-title-en="Privacy Policy · LocalStudio" data-title-zh="隐私政策 · 本地工坊">Privacy Policy · LocalStudio</title>
+  <link rel="stylesheet" href="style.css?v=20261204">
+</head>
+<body>
+  <a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+
+  <header>
+    <a class="brand" href="./">
+      <span class="en">LocalStudio</span>
+      <span class="zh">本地工坊</span>
+    </a>
+    <nav aria-label="Site navigation">
+      <a aria-current="page" href="./"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+      <a href="support.html"><span class="en">Technical Support</span><span class="zh">技术支持</span></a>
+    </nav>
+    <button class="language" type="button" aria-label="切换为中文">中文</button>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="eyebrow">
+        <span class="en">LOCALSTUDIO · ON-DEVICE PRIVACY</span>
+        <span class="zh">本地工坊 · 端侧隐私声明</span>
+      </div>
+      <h1>
+        <span class="en">Privacy Policy</span>
+        <span class="zh">隐私政策</span>
+      </h1>
+      <p class="lead">
+        <span class="en">LocalStudio processes ID photos, images, scanned documents, OCR text, handwritten signatures, audio, and video locally on your device. No account, no ads, and no tracking.</span>
+        <span class="zh">本地工坊（LocalStudio）的所有证件照制作、图片贴纸、文档扫描与 OCR、手写签名及音视频处理均在您的设备本地完成。无需注册账号、无广告、无行为追踪。</span>
+      </p>
+      <div class="meta-row">
+        <span class="badge"><span class="en">100% On-Device Media Processing</span><span class="zh">媒体数据全程本地处理</span></span>
+        <span class="badge"><span class="en">Zero Developer Servers</span><span class="zh">不上传开发者服务器</span></span>
+        <span class="badge"><span class="en">Updated: 2026-12-04</span><span class="zh">更新日期：2026-12-04</span></span>
+      </div>
+    </div>
+
+    <div class="toc" aria-label="Table of contents">
+      <a href="#overview"><span class="en">1. Overview</span><span class="zh">1. 适用范围与原则</span></a>
+      <a href="#media"><span class="en">2. Media &amp; Permissions</span><span class="zh">2. 本地媒体与权限</span></a>
+      <a href="#ai-models"><span class="en">3. On-Device AI &amp; Models</span><span class="zh">3. 端侧 AI 与模型资源</span></a>
+      <a href="#purchases"><span class="en">4. App Store Verification</span><span class="zh">4. 正版购买验证</span></a>
+      <a href="#storage"><span class="en">5. Storage &amp; Control</span><span class="zh">5. 本地存储与管理</span></a>
+      <a href="#website"><span class="en">6. Website &amp; Support</span><span class="zh">6. 网站与客服联系</span></a>
+      <a href="#updates"><span class="en">7. Children &amp; Updates</span><span class="zh">7. 未成年人与政策更新</span></a>
+    </div>
+
+    <article lang="en">
+      <section id="overview">
+        <h2>1. Scope and Core Principles</h2>
+        <p>This Privacy Policy applies to the <strong>LocalStudio</strong> app for iPhone and iPad (localized in Chinese as <strong>本地工坊</strong>) and its accompanying privacy and support website. LocalStudio is built as an offline-first media studio covering ID photo creation, image conversion and foreground stickers, document scanning with searchable PDF OCR, handwritten signatures, and audio/video editing.</p>
+        <ul>
+          <li><strong>No account required:</strong> You can use LocalStudio without creating or signing in to any developer account.</li>
+          <li><strong>No server uploads for media:</strong> We do not operate servers that receive, view, store, or train on your photos, documents, signatures, audio, or videos.</li>
+          <li><strong>No ads or third-party tracking SDKs:</strong> LocalStudio contains no advertising networks, no third-party analytics SDKs, and does not access your device advertising identifier (IDFA).</li>
+        </ul>
+      </section>
+
+      <section id="media">
+        <h2>2. On-Device Media Processing and System Permissions</h2>
+        <p>LocalStudio accesses media only when you explicitly pick items or grant system permissions, and processes all files inside your device using Apple system frameworks (such as Vision, VisionKit, Core Image, PencilKit, AVFoundation, Image I/O, and PDFKit):</p>
+        <ul>
+          <li><strong>Photos Library (Read):</strong> Used solely to load photos, images, or videos you select for ID photo editing, background replacement, sticker creation, or media conversion.</li>
+          <li><strong>Photos Library (Add Only / Write):</strong> Used solely when you choose to save exported ID photos, transparent PNG signatures, edited images, or exported videos back to your Photos library.</li>
+          <li><strong>Camera:</strong> Used only when you choose to take a portrait photo inside the app or scan paper documents with the system document scanner.</li>
+          <li><strong>Files (Security-Scoped Access):</strong> Used when you import images, PDFs, audio, or video from the system Files app, or export finished files locally. Temporary working files remain inside the app's sandbox temporary directory and are never transmitted to developer servers.</li>
+        </ul>
+      </section>
+
+      <section id="ai-models">
+        <h2>3. On-Device AI, OCR, and Optional Apple Model Resources</h2>
+        <p>Automatic portrait matting, manual brush editing, ID photo compliance inspection, document corner detection, OCR text recognition, handwritten signature rendering, and audio/video processing run locally on your device.</p>
+        <p>Regular offline processing makes no network requests to developer servers. Only if you choose to trigger the optional interactive point-selection cutout feature on a device where Apple's interactive segmentation model is not yet cached, LocalStudio asks Apple's system framework to prepare that model resource directly from Apple.</p>
+      </section>
+
+      <section id="purchases">
+        <h2>4. App Store Purchase Verification (StoreKit)</h2>
+        <p>LocalStudio uses Apple's StoreKit (<code>AppTransaction</code>) on-device to cryptographically verify that your copy of the app was legitimately obtained from the App Store. When automatic verification requires refreshing or when you tap <em>Verify App Store Purchase</em>, the app communicates directly with Apple's StoreKit service to sync your signed transaction.</p>
+        <p>We never receive your Apple Account password, credit card number, or billing details. Apple's processing of App Store purchases is governed by Apple's Privacy Policy.</p>
+      </section>
+
+      <section id="storage">
+        <h2>5. Local Storage, Retention, and Your Controls</h2>
+        <p>LocalStudio stores only lightweight interface preferences on-device via <code>UserDefaults</code> (such as your chosen app language and ID photo region preset). Signatures saved to the in-app Signature Library remain in local session memory unless you export them to Photos or Files.</p>
+        <p>You can revoke Camera or Photos access at any time in <strong>iOS/iPadOS Settings &gt; Privacy &amp; Security</strong> (or in LocalStudio's app settings), or uninstall the app to remove all local app sandbox data.</p>
+      </section>
+
+      <section id="website">
+        <h2>6. Privacy &amp; Support Website and Email Contact</h2>
+        <p>This website requires no login, sets no advertising or analytics cookies, and uses no third-party tracking scripts. Your selected display language (<code>en</code> or <code>zh-CN</code>) is stored only in your browser's local storage (<code>localStorage</code>).</p>
+        <p>This website is hosted on GitHub Pages. When you visit it, GitHub may process technical request metadata such as IP addresses and access logs to deliver and secure the service under the GitHub Privacy Statement.</p>
+        <p>If you contact support by email at <a href="mailto:charlieleung842@gmail.com">charlieleung842@gmail.com</a>, we use the information you send solely to reply and resolve your request. Please do not email sensitive personal ID photos, private documents, or Apple Account credentials.</p>
+      </section>
+
+      <section id="updates">
+        <h2>7. Children's Privacy and Policy Updates</h2>
+        <p>LocalStudio does not knowingly collect personal data from children. If a parent or guardian believes a child has sent personal information via support email, please contact us and we will promptly delete the correspondence.</p>
+        <p>We may update this Privacy Policy when app features or legal requirements change. Updates will be reflected by the revision date at the top of this page.</p>
+      </section>
+    </article>
+
+    <article lang="zh-CN">
+      <section id="overview">
+        <h2>1. 适用范围与核心原则</h2>
+        <p>本隐私政策适用于 iPhone 与 iPad 端的 <strong>本地工坊（LocalStudio）</strong> 应用及其配套隐私与技术支持网站。本地工坊是一款离线优先的媒体工作台，涵盖证件照制作、图片压缩转码与前景贴纸、文档扫描与可搜索 PDF OCR、手写签名及音视频剪辑功能。</p>
+        <ul>
+          <li><strong>无需注册账号：</strong>您无需创建或登录任何开发者账号即可使用全部核心功能。</li>
+          <li><strong>媒体文件不上传：</strong>我们不运营用于接收、查看、存储或训练您照片、文档、签名或音视频文件的后台服务器。</li>
+          <li><strong>无广告与第三方追踪：</strong>应用内不接入广告联盟或第三方行为分析 SDK，不读取广告标识符（IDFA）。</li>
+        </ul>
+      </section>
+
+      <section id="media">
+        <h2>2. 本地媒体处理与系统权限说明</h2>
+        <p>仅在您主动选择素材或授予系统权限时，本地工坊才会读取相应文件，并通过 Apple 系统框架（如 Vision、VisionKit、Core Image、PencilKit、AVFoundation、Image I/O 与 PDFKit）在设备端本地完成处理：</p>
+        <ul>
+          <li><strong>相册读取权限：</strong>仅用于加载您主动选取的照片、图片或视频，以进行证件照制作、换底、贴纸抠图或格式转换。</li>
+          <li><strong>相册写入权限：</strong>仅用于将您导出的证件照、透明签名 PNG、处理后的图片或音视频成品保存至系统相册。</li>
+          <li><strong>相机权限：</strong>仅用于您在应用内拍摄证件照人像，或通过系统文档扫描相机拍摄纸质文档。</li>
+          <li><strong>本地文件导入与导出：</strong>在您通过系统“文件”选择器导入或导出图片、PDF、音频或视频时使用安全作用域权限；处理期间生成的临时文件仅保存在应用沙盒临时目录中，不会发送至开发者服务器。</li>
+        </ul>
+      </section>
+
+      <section id="ai-models">
+        <h2>3. 端侧智能、OCR 与可选 Apple 模型资源</h2>
+        <p>自动人像抠图、手动笔刷修图、证件照合规检查、纸张四角检测与 OCR 文字识别、手写签名渲染以及音视频变速合成均在您的设备本地运行。</p>
+        <p>常规离线处理路径不向开发者服务器发起任何网络请求。仅当您主动使用“AI 点按精细抠图”功能且当前设备尚未缓存 Apple 交互式分割模型时，应用才会请求 Apple 系统框架从 Apple 准备该端侧模型资源。</p>
+      </section>
+
+      <section id="purchases">
+        <h2>4. App Store 正版授权验证（StoreKit）</h2>
+        <p>本地工坊使用 Apple StoreKit（<code>AppTransaction</code>）在设备端验证应用的 App Store 正版购买记录。当首次校验需要刷新或您点击“验证 App Store 购买记录”时，应用会直接与 Apple StoreKit 服务通信以同步由 Apple 签名的交易凭证。</p>
+        <p>开发者无法获取您的 Apple 账户密码、银行卡号或账单信息。Apple 对购买交易的数据处理适用 Apple 官方隐私政策。</p>
+      </section>
+
+      <section id="storage">
+        <h2>5. 本地存储、保留与您的控制权</h2>
+        <p>应用仅通过系统 <code>UserDefaults</code> 在本地保存轻量的界面偏好设置（例如界面语言与证件照默认国家/地区预设）。您在当次使用中存入应用内签名库的手写签名仅保留于本地内存，除非您主动将其导出保存至相册或“文件”。</p>
+        <p>您可以随时在 <strong>系统设置 &gt; 隐私与安全性</strong>（或应用设置页）撤销相册或相机权限，也可通过卸载应用清除本地沙盒中的应用数据。</p>
+      </section>
+
+      <section id="website">
+        <h2>6. 网站托管与客服联系</h2>
+        <p>本隐私与技术支持网站无需登录，不使用广告或访问统计 Cookie，也不加载第三方追踪脚本。您选择的页面语言（<code>en</code> 或 <code>zh-CN</code>）仅保存在您本地浏览器的 <code>localStorage</code> 中。</p>
+        <p>本网站托管于 GitHub Pages。您访问本网站时，GitHub 可能会依据其隐私声明处理用于提供服务与安全防护的技术日志与 IP 地址。</p>
+        <p>若您通过邮箱 <a href="mailto:charlieleung842@gmail.com">charlieleung842@gmail.com</a> 联系我们，我们仅会使用您提供的信息用于答复咨询或处理隐私请求。请勿在邮件中发送敏感证件原件照片、私密文档或 Apple 账户密码。</p>
+      </section>
+
+      <section id="updates">
+        <h2>7. 未成年人保护与政策更新</h2>
+        <p>本地工坊不会主动收集未成年人的个人信息。如监护人认为未成年人通过客服邮件向我们发送了不当个人信息，请随时通过上述邮箱联系我们予以删除。</p>
+        <p>若应用功能或适用法规发生变化，我们会相应更新本政策，并在页面顶部更新修订日期。</p>
+      </section>
+    </article>
+
+    <div class="contact-card">
+      <div>
+        <div class="contact-label"><span class="en">PRIVACY &amp; SUPPORT CONTACT</span><span class="zh">隐私与支持联系邮箱</span></div>
+        <a class="contact-email" href="mailto:charlieleung842@gmail.com">charlieleung842@gmail.com</a>
+        <p class="contact-note">
+          <span class="en">Need troubleshooting help or App Store purchase guidance? Visit our <a href="support.html">Technical Support</a> page.</span>
+          <span class="zh">遇到使用问题或正版授权校验疑问？请访问我们的 <a href="support.html">技术支持</a> 页面。</span>
+        </p>
+      </div>
+      <a class="button" href="support.html"><span class="en">Open Support</span><span class="zh">查看技术支持</span></a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 LocalStudio · <span class="en">All processing stays on your device</span><span class="zh">全链路本地离线处理</span></span>
+    <span class="footer-links">
+      <a href="./"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+      <a href="support.html"><span class="en">Support</span><span class="zh">技术支持</span></a>
+      <a href="https://apps.apple.com/app/id6842755853" target="_blank" rel="noopener noreferrer">App Store</a>
+    </span>
+  </footer>
+
+  <script src="app.js?v=20261204"></script>
+</body>
+</html>
